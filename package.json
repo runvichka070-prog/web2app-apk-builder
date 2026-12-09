@@ -1,8 +1,8 @@
 {
-  "name": "khmerwebapp",
+  "name": "it",
   "version": "1.0.0",
   "private": true,
-  "description": "Khmer Web App built with Web2App Builder Studio",
+  "description": "សិស្សIT built with Web2App Builder Studio",
   "scripts": {
     "sync:android": "npx cap sync android"
   },

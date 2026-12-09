@@ -1,9 +1,13 @@
 {
   "appId": "com.khmerapp.web",
-  "appName": "Khmer Web App",
+  "appName": "សិស្សIT",
   "webDir": "www",
   "android": {
     "allowMixedContent": true,
     "backgroundColor": "#c32c2c"
+  },
+  "server": {
+    "url": "https://stuit.chanvirak2012.workers.dev/",
+    "cleartext": false
   }
 }

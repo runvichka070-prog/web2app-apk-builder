@@ -44,18 +44,18 @@ jobs:
 
       - name: Prepare APK file
         run: |
-          cp android/app/build/outputs/apk/debug/app-debug.apk "khmerwebapp-v1.0.0.apk"
+          cp android/app/build/outputs/apk/debug/app-debug.apk "it-v1.0.0.apk"
 
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
         with:
-          name: khmerwebapp-apk
-          path: khmerwebapp-v1.0.0.apk
+          name: it-apk
+          path: it-v1.0.0.apk
 
       - name: Publish Direct Download Release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create "apk-${{ github.run_id }}" "khmerwebapp-v1.0.0.apk" \
-            --title "Khmer Web App v1.0.0 (#${{ github.run_number }})" \
+          gh release create "apk-${{ github.run_id }}" "it-v1.0.0.apk" \
+            --title "សិស្សIT v1.0.0 (#${{ github.run_number }})" \
             --notes "Built automatically by Web2App Builder Studio"

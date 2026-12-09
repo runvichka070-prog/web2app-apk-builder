@@ -1,8 +1,0 @@
-{
-  "appId": "com.meatsales.kh.seller",
-  "appName": "Seller Portable",
-  "webDir": "www",
-  "server": {
-    "androidScheme": "https"
-  }
-}
