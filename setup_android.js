@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const APP_VERSION_NAME = "1.0.0";
+const APP_VERSION_NAME = "ver.1";
 const APP_VERSION_CODE = 2;
 const THEME_COLOR = "#09090b";
 const PERMISSIONS = [

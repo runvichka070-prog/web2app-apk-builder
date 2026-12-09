@@ -1,13 +1,13 @@
 {
-  "appId": "TEACHER",
-  "appName": "គ្រូIT",
+  "appId": "delevey",
+  "appName": "Moto",
   "webDir": "www",
   "android": {
     "allowMixedContent": true,
     "backgroundColor": "#c32c2c"
   },
   "server": {
-    "url": "https://small-unit-dce5.chanvirak2012.workers.dev/",
+    "url": "https://delivery.tamleng29.workers.dev",
     "cleartext": false
   }
 }

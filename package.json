@@ -1,8 +1,8 @@
 {
-  "name": "it",
-  "version": "1.0.0",
+  "name": "moto",
+  "version": "ver.1",
   "private": true,
-  "description": "គ្រូIT built with Web2App Builder Studio",
+  "description": "Moto built with Web2App Builder Studio",
   "scripts": {
     "sync:android": "npx cap sync android"
   },
