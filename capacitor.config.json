@@ -5,9 +5,5 @@
   "android": {
     "allowMixedContent": true,
     "backgroundColor": "#c32c2c"
-  },
-  "server": {
-    "url": "https://ownerapp.tamleng29.workers.dev/",
-    "cleartext": false
   }
 }
