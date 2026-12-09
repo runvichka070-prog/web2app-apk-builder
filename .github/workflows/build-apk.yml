@@ -57,5 +57,5 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           gh release create "apk-${{ github.run_id }}" "it-v1.0.0.apk" \
-            --title "សិស្សIT v1.0.0 (#${{ github.run_number }})" \
+            --title "គ្រូIT v1.0.0 (#${{ github.run_number }})" \
             --notes "Built automatically by Web2App Builder Studio"

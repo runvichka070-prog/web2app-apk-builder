@@ -2,7 +2,7 @@
   "name": "it",
   "version": "1.0.0",
   "private": true,
-  "description": "សិស្សIT built with Web2App Builder Studio",
+  "description": "គ្រូIT built with Web2App Builder Studio",
   "scripts": {
     "sync:android": "npx cap sync android"
   },

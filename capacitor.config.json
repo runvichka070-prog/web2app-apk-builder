@@ -1,13 +1,13 @@
 {
-  "appId": "com.khmerapp.web",
-  "appName": "សិស្សIT",
+  "appId": "com.TEACHER.web",
+  "appName": "គ្រូIT",
   "webDir": "www",
   "android": {
     "allowMixedContent": true,
     "backgroundColor": "#c32c2c"
   },
   "server": {
-    "url": "https://stuit.chanvirak2012.workers.dev/",
+    "url": "https://small-unit-dce5.chanvirak2012.workers.dev/",
     "cleartext": false
   }
 }
